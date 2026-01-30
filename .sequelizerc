@@ -1,0 +1,9 @@
+// .sequelizerc
+// Keep Sequelize CLI on plain JS migrations/config.
+const path = require('path');
+
+module.exports = {
+    config: path.resolve('sequelize.config.cjs'),
+    'migrations-path': path.resolve('src/database', 'migrations'),
+    'seeders-path': path.resolve('src/database', 'seeders'),
+};
